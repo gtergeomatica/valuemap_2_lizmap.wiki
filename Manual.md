@@ -4,7 +4,7 @@ _fieldname_ --> stores the name of the field with ValueMap widget
 _cod_ --> stores the label of the ValueMap
 _description_ --> stores the description of the ValueMap
 
-The _**valuemap**_ table is saved in the related QGIS project _*media**_. If this folder does not exist, it is automatically created.
+The _**valuemap**_ table is saved in the related QGIS project _**media**_. If this folder does not exist, it is automatically created.
 
 The _**valuemap**_ table must be added as layer in Lizmap Web Client (it is not necessary to show the table in the layer tree).
 
