@@ -6,7 +6,7 @@ _description_ --> contiene la descrizione del ValueMap
 
 La tabella _**valuemap**_ viene salvata nella cartella _**media**_ relativa a l progetto QGIS. Se la cartella media non esiste, questa viene automaticamente creata.
 
-La tabella _**valuemap**_ deve essere pubblicata come layer in Lizmap Web Client (non è necessario che venga visualizzata in legenda).
+La tabella _**valuemap**_ deve essere pubblicata come **layer WFS** in Lizmap Web Client (non è necessario che venga visualizzata in legenda).
 
 Il Plugin inoltre, scrive direttamente nel file **valueMap_in_attributeTable.js** i nomi dei layer per i quali sono state trovate colonne con widget ValueMap. Il file javascript deve essere salvato nella cartella appropriata (media/js/nome_progetto). Se non esiste già, il file viene automaticamente salvato dal Plugin nella cartella appropriata. Se la cartella non esiste, questa viene creata automaticamente.
 
