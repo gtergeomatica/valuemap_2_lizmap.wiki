@@ -6,6 +6,6 @@ _description_ --> stores the description of the ValueMap
 
 The _**valuemap**_ table is saved in the related QGIS project _**media**_. If this folder does not exist, it is automatically created.
 
-The _**valuemap**_ table must be added as layer in Lizmap Web Client (it is not necessary to show the table in the layer tree).
+The _**valuemap**_ table must be added as **layer WFS** in Lizmap Web Client (it is not necessary to show the table in the layer tree).
 
 The plugin also compiles the **valueMap_in_attributeTable.js** file adding the list of layers names with ValueMap columns. The javascript file must be saved in the proper folder (media/js/nome_progetto). If it does not already exist, the file is automatically saved in the proper folder. If the folder does not exist, it is automatically created by the plugin.
