@@ -11,3 +11,4 @@ La tabella _**valuemap**_ deve essere pubblicata come **layer WFS** in Lizmap We
 
 Il Plugin inoltre, scrive direttamente nel file **valueMap_in_attributeTable.js** i nomi dei layer per i quali sono state trovate colonne con widget ValueMap. Il file javascript deve essere salvato nella cartella appropriata (media/js/nome_progetto). Se non esiste già, il file viene automaticamente salvato dal Plugin nella cartella appropriata. Se la cartella non esiste, questa viene creata automaticamente.
 
+Con Lizmap 3.3 lo script valueMap_in_attributeTable.js funziona solo con colonne di tipo testo. I campi numerici saranno supportati a partire dalla versione 3.4 di Lizmap. Al momento, è necessario salvare il file **attributeTable.js**, che si trova nella cartella del plugin, nella cartella _media/js/nome_progetto_. Salvando questo file nella cartella appropriata, il file valueMap_in_attributeTable.js funziona anche con le colonne numeriche.
