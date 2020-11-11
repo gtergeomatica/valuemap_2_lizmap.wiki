@@ -1,9 +1,9 @@
 This plugin Creates a non-spatial table layer, which is used by the **valueMap_in_attributeTable.js** file javascript. This file allows displaying descriptions instead of codes for columns with Value Map widget in the Attribute Table tool of Lizmap Web Client. By default, the Attribute Table tool shows the code of the ValuMap and not the related description.
 The table is automatically created and filled by the Plugin with all codes and descriptions from all columns with ValueMap widget. Moreover, the table is automatically named _**valuemap**_ and loaded in the QGIS Project. The valuemap table is made of four columns:
-_fieldname_ --> stores the name of the field with the ValueMap widget
-_cod_ --> stores the label of the ValueMap
-_description_ --> stores the description of the ValueMap
-_layer_ --> stores the related layer name
+* _fieldname_ --> stores the name of the field with the ValueMap widget
+* _cod_ --> stores the label of the ValueMap
+* _description_ --> stores the description of the ValueMap
+* _layer_ --> stores the related layer name
 
 The _**valuemap**_ table is saved in the related QGIS project _**media**_ folder. If this folder does not exist, it is automatically created.
 
