@@ -1,8 +1,9 @@
-Questo plugin creare una tabella (non spatial) che viene utilizzata dal file javascript **valueMap_in_attributeTable.js** che permette di visualizzare, nel tool Tabella Attributi di Lizmap Web Client, la descrizione invece del codice per le colonne della tabella con widget ValueMap. Di default infatti, nel tool Tabella Attributi di Lizmap Web Clientviene visualizzato il codice e non la descrizione del ValueMap. 
-La tabella è automaticamente creata e compilata dal Plugin con tutti i codici e le descrizioni di tutte le colonne con widget ValueMap, inoltre viene automaticamente nominata _**valuemap**_ e caricata nel progetto QGIS. La tabella valuemap è composta da tre colonne:
-_fieldname_ --> contiene il nome della colonna con widget ValueMap
-_cod_ --> contiene il codice del ValueMap
-_description_ --> contiene la descrizione del ValueMap
+Questo plugin creare una tabella (non spatial) che viene utilizzata dal file javascript **valueMap_in_attributeTable.js** che permette di visualizzare, nel tool Tabella Attributi di Lizmap Web Client, la descrizione invece del codice per le colonne della tabella con widget Value Map. Di default infatti, nel tool Tabella Attributi di Lizmap Web Client viene visualizzato il codice e non la descrizione del ValueMap. 
+La tabella è automaticamente creata e compilata dal Plugin con tutti i codici e le descrizioni di tutte le colonne con widget Value Map, inoltre viene automaticamente nominata _**valuemap**_ e caricata nel progetto QGIS. La tabella valuemap è composta da 4 colonne:
+* _fieldname_ --> contiene il nome della colonna con widget ValueMap
+* _cod_ --> contiene il codice del ValueMap
+* _description_ --> contiene la descrizione del ValueMap
+* _layer_ --> contiene il nome del relativo layer
 
 La tabella _**valuemap**_ viene salvata nella cartella _**media**_ relativa a l progetto QGIS. Se la cartella media non esiste, questa viene automaticamente creata.
 
